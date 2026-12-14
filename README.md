@@ -50,7 +50,7 @@ The first request creates `demo.db` with a year of generated orders. Ask it some
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/img/demo-dark.png">
-    <img alt="curl request to /ask and the JSON response with the top 3 products of March 2026" src="docs/img/demo-light.png" width="80%">
+    <img alt="curl request to /ask and the JSON response with the top 3 products of March 2026" src="docs/img/demo-light.png" width="100%">
   </picture>
 </p>
 
@@ -58,10 +58,13 @@ No LLM is needed for that answer. Without one, an offline router handles the que
 
 ```bash
 # local, with Ollama
-export SQLGUARD_LLM_BASE_URL=http://localhost:11434/v1 SQLGUARD_LLM_MODEL=llama3.1
+export SQLGUARD_LLM_BASE_URL=http://localhost:11434/v1
+export SQLGUARD_LLM_MODEL=llama3.1
 
 # or a hosted API
-export SQLGUARD_LLM_BASE_URL=https://api.openai.com/v1 SQLGUARD_LLM_MODEL=gpt-4o-mini SQLGUARD_LLM_API_KEY=sk-...
+export SQLGUARD_LLM_BASE_URL=https://api.openai.com/v1
+export SQLGUARD_LLM_MODEL=gpt-4o-mini
+export SQLGUARD_LLM_API_KEY=sk-...
 ```
 
 ## How it works
