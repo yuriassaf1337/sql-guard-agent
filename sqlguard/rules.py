@@ -113,7 +113,7 @@ assert set(RuleId.__args__) == set(RULES), "RuleId literal out of sync with RULE
 
 
 class RuleCall(BaseModel):
-    """What a router returns: which audited rule to run and with which raw params."""
+    """Router output: the audited rule to run and its raw, not yet validated params."""
     model_config = ConfigDict(extra="forbid")
     rule_id: RuleId
     params: dict = Field(default_factory=dict)

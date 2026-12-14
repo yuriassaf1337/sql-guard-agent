@@ -1,0 +1,33 @@
+{
+  "rule_id": "top_products",
+  "title": "Best-selling products",
+  "params": {
+    "start": "2026-03-01",
+    "end": "2026-03-31",
+    "limit": 3
+  },
+  "routed_by": "fallback",
+  "columns": [
+    "name",
+    "units",
+    "revenue"
+  ],
+  "rows": [
+    [
+      "Suco de laranja 1L",
+      138,
+      1587.0
+    ],
+    [
+      "Biscoito 200g",
+      134,
+      562.8
+    ],
+    [
+      "Pão de forma",
+      133,
+      1130.5
+    ]
+  ],
+  "elapsed_ms": 2.41
+}
